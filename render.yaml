@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: code-server
+    runtime: docker
+    plan: free
+    envVars:
+      - key: PASSWORD
+        sync: false
